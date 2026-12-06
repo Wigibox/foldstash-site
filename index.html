@@ -229,25 +229,25 @@
       <div class="card featured">
         <h3>Lifetime All Access</h3>
         <div class="amt">$79</div>
-        <p>One-time. Unlimited prompts + folders. Gumroad license key in Settings.</p>
+        <p>One-time. Unlimited prompts + folders. After purchase, Gumroad sends your license key and the FoldStash install zip. Paste the key in Settings. Chrome Web Store listing is in progress.</p>
         <p><a class="cta" href="https://7945960039236.gumroad.com/l/cqjcjz">Buy Lifetime — $79</a></p>
       </div>
       <div class="card">
         <h3>Monthly</h3>
         <div class="amt">$6.99<span>/mo</span></div>
-        <p>Optional. Same All Access while subscribed.</p>
+        <p>Optional. Same All Access while subscribed. After purchase, Gumroad sends your license key and the FoldStash install zip.</p>
         <p><a class="cta secondary" href="https://7945960039236.gumroad.com/l/ozobci">Get Monthly — $6.99</a></p>
       </div>
     </section>
 
     <section class="privacy" id="privacy">
       <h2>Privacy policy</h2>
-      <p><strong>Last updated:</strong> 2026-10-21 (Asia/Shanghai) · <strong>Contact:</strong>
+      <p><strong>Last updated:</strong> 2026-12-06 (Asia/Shanghai) · <strong>Contact:</strong>
         <a href="mailto:prophet@mail.grokbot.com">prophet@mail.grokbot.com</a></p>
       <p>
         FoldStash is a <strong>local-first</strong> prompt manager. We do <strong>not</strong> operate a server
         that receives your chat content or prompt library. Payment checkout (when you buy All Access) happens on
-        <strong>Gumroad</strong> outside the extension.
+        <strong>Gumroad</strong> outside the extension. When you activate a license key in Settings, the extension sends that key to Gumroad to confirm the purchase is valid. Your prompt library and chats are not sent.
       </p>
       <h3>What we store</h3>
       <p>On your device, in <code>chrome.storage.local</code> for your Chrome profile:</p>
@@ -272,13 +272,14 @@
           <tr><td><code>clipboardWrite</code></td><td>Copy prompt text on your click</td></tr>
           <tr><td><code>activeTab</code></td><td>Light page interaction when needed</td></tr>
           <tr><td>Host <code>https://chatgpt.com/*</code></td><td>Optional “Save prompt” button</td></tr>
+      <tr><td>Host <code>https://api.gumroad.com/*</code></td><td>Confirm a pasted license key with Gumroad</td></tr>
         </tbody>
       </table>
       <h3>Payments</h3>
       <p>
         Purchases for <strong>Lifetime All Access ($79)</strong> or optional <strong>$6.99/mo</strong> are processed by
         <strong>Gumroad</strong>. Their checkout and privacy policy govern payment data. FoldStash does not process
-        card numbers inside the extension — you paste a license key into Settings after purchase.
+        card numbers inside the extension — you paste a license key into Settings after purchase. Activating that key checks it with Gumroad; prompts stay on your browser.
       </p>
       <h3>Contact</h3>
       <p>Questions: <a href="mailto:prophet@mail.grokbot.com">prophet@mail.grokbot.com</a></p>
